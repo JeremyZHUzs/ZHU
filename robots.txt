@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeremyzhuzs.github.io/ZHU/sitemap.xml
